@@ -47,8 +47,8 @@ public class EmployeeFileManager {
                 String managerType = parts[9].trim();
 
                 employees.add(new Employee(
-                        firstName, lastName, gender, email, salary,
-                        department, position, jobTitle, company, managerType
+                        firstName, lastName, gender, salary,
+                        department, email, position, jobTitle, company, managerType
                 ));
             }
         } catch (IOException e) {
@@ -84,4 +84,4 @@ public class EmployeeFileManager {
         }
     }
 }
-}
+
